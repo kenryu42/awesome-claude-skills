@@ -77,6 +77,7 @@ Skills can be accessed programmatically via the [`/v1/skills`](https://docs.clau
 | Skill                                                                               | Description                                                                                       |
 | :---------------------------------------------------------------------------------- | :------------------------------------------------------------------------------------------------ |
 | [Notion Skills for Claude](https://notiondevs.notion.site/notion-skills-for-claude) | Notion Skills for Claude are step-by-step guides that teach Claude how to do real work in Notion. |
+| [Kling AI Skills for Claude](https://github.com/klingai-tech/claude-plugin) | Official skills and remote OAuth 2.1 MCP connector for generating 1080p videos, keyframe images, motion-control animations, and multi-shot storyboards. |
 
 ### Community Skills
 
