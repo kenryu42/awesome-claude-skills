@@ -102,6 +102,8 @@ Skills can be accessed programmatically via the [`/v1/skills`](https://docs.clau
 
 _More community skills are on the way. Add yours by submitting a pull request._
 
+
+- **[ViralForge](https://github.com/fendouai/ViralForge/tree/main/skills/viralforge)** - Analyze local video structure and export editable projects through CLI and MCP.
 ## Resources
 
 ### Official Documentations
