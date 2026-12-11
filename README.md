@@ -77,6 +77,7 @@ Skills can be accessed programmatically via the [`/v1/skills`](https://docs.clau
 | Skill                                                                               | Description                                                                                       |
 | :---------------------------------------------------------------------------------- | :------------------------------------------------------------------------------------------------ |
 | [Notion Skills for Claude](https://notiondevs.notion.site/notion-skills-for-claude) | Notion Skills for Claude are step-by-step guides that teach Claude how to do real work in Notion. |
+| **[Lead Scorer Outreach](https://github.com/nymphar-ai/lead-scorer-plugin)** | Connects Claude to a marketing and sales workspace with 32 skills for monitoring conversations, planning content, scoring leads and preparing outreach. |
 
 ### Community Skills
 
